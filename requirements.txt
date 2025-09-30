@@ -1,0 +1,6 @@
+gradio==5.20.0
+numpy==2.2.3
+opencv_python==4.11.0.86
+spaces==0.32.0
+ultralytics==8.3.64
+ffmpeg-python==0.2.0
